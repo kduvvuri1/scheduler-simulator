@@ -57,5 +57,6 @@ Runs all three algorithms and shows their outputs together. SJF had the lowest a
 ## Notes
 - Built for my OS class project (Fall 2025, Kartikeya Duvvuri).
 - Uses Java, no fancy software needed; Just a text editor and JDK.
-- Check `output/sample_output.txt` for full results and `project_report.pdf` for details.
+- Check `output/output.txt` for full results and `project_report.pdf` for details.
+
 
